@@ -1,7 +1,4 @@
 # hERG Cardiotoxicity & Phytochemical Safety Screener
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vaishnavikolli7/herg-cardiotoxicity-screener/blob/main/hERG%20cardiotoxicity%20and%20phytochemical%20safety%20screener.ipynb)
-
 Built on **Google Colab** using Python, RDKit & LightGBM.
 
 SMILES-based screener to flag hERG liability for phytochemicals.
